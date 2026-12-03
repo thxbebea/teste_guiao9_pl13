@@ -13,7 +13,7 @@ public class EscritorStock {
         // Este atraso só foi posto para testes. Se alguém se esquecer
         // de mudar para 0 antes de correr o código, vai tornar o
         // programa super lento...
-        ServicoPerfil.aprovarArmazem(1000 * 5);
+        ServicoPerfil.aprovarArmazem(0);
     }
 
     public static void formatarTransportadora() {
